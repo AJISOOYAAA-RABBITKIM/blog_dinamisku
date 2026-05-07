@@ -145,5 +145,7 @@ blogku/
 
 ## 📞 Dukungan
 Jika ada pertanyaan atau masalah, silakan hubungi pengembang.
++6283895090119
+instagram : krw_ajisr
 
 **Selamat ngeblog! 🎉**
